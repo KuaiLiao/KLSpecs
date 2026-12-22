@@ -43,7 +43,7 @@ our or fork repo specs
 | --- | --- | --- |
 | [YYModel](https://github.com/KuaiLiao/YYModel) | 添加扩展 | 1.0.4.4 |
 | [YYText](https://github.com/KuaiLiao/YYText) | 1.合并`YYText`原始`repo`中各位社区朋友提供的`Fix MR` <br>2. Fix: compile error | 1.0.7.2 |
-| [YYImage](https://github.com/KuaiLiao/YYImage) | 1.处理警告 <br>2.废弃方法 <br>3.提升最低支持版本 | 1.0.4.1 |
+| [YYImage](https://github.com/KuaiLiao/YYImage) | 1.处理警告 <br>2.废弃方法 <br>3.提升最低支持版本 <br>4.修复 EXIF 方向旋转后 JPEG 条纹/拉伸 | 1.0.4.2 |
 | [YYCache](https://github.com/KuaiLiao/YYCache) | 1.SPM <br>2.Fix crash | 1.0.5 |
 
 
