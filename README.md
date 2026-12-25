@@ -34,7 +34,7 @@ our or fork repo specs
 | [Diagnostics](https://github.com/AvdLee/Diagnostics) | 允许用户轻松共享诊断信息给支持团队 | 7.0.0 |
 | [ExceptionCatcher](https://github.com/sindresorhus/ExceptionCatcher) | 在Swift中捕获Objective-C异常 | 2.2.0 |
 | [DebugSwift](https://github.com/DebugSwift/DebugSwift) | 开发调试工具 | 1.19.0 |
-| [AWERTL](https://github.com/KuaiLiao/AWERTL) | 1. 同步 RTL 扩展并替换私有 swizzle<br>2. 完善原生布局适配并移除 Masonry Hook | 1.2.0 |
+| [AWERTL](https://github.com/KuaiLiao/AWERTL) | 1. 修复 iPhone Duo 开启 RTL 后的不对称安全区与隐藏系统栏镜像<br>2. 新增 `targetLayoutDirection` 统一应用内方向切换 | 1.3.0 |
 
 
 ### YY Family
